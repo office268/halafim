@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/DavidM/**)",
+      "Read(//c/ProgramData/**)",
+      "Read(//c/Program Files/**)"
+    ]
+  }
+}
